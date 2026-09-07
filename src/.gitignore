@@ -49,6 +49,8 @@ logs/
 
 # Models (large files)
 *.pt
+# Published application checkpoints are versioned through Git LFS.
+!/models/*.pt
 *.onnx
 *.pb
 
